@@ -59,9 +59,7 @@ fedex-logistics-scms-eda/
 │   └── eda_utils.py                        # Reusable loading, audit, validation & wrangling helpers
 ├── docs/
 │   ├── DATA_DICTIONARY.md                  # Full 33-column + engineered feature reference
-│   ├── GITHUB_SETUP.md                     # Clean Git push & Colab output-saving guide
-│   ├── PRESENTATION_SLIDES.md              # 8-slide presentation outline
-│   └── VIDEO_PRESENTATION_SCRIPT.md        # 5.5-minute narration script (25% rubric weight)
+│   └── GITHUB_SETUP.md                     # Clean Git push & Colab output-saving guide
 ├── .gitignore
 ├── requirements.txt
 └── README.md
